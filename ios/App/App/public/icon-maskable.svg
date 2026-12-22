@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="vc-brand" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B00" />
+      <stop offset="52%" stop-color="#FF4757" />
+      <stop offset="100%" stop-color="#FF2E93" />
+    </linearGradient>
+    <linearGradient id="vc-soft" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9A3C" />
+      <stop offset="100%" stop-color="#FF5CAA" />
+    </linearGradient>
+    <linearGradient id="vc-bg-full" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1525" />
+      <stop offset="50%" stop-color="#0E0E15" />
+      <stop offset="100%" stop-color="#190E1B" />
+    </linearGradient>
+    <radialGradient id="vc-center-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) scale(230)">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#FF2E93" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B0B0F" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Full-bleed background for Android adaptive/maskable & iOS cropping -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#vc-bg-full)" />
+  <rect x="0" y="0" width="512" height="512" fill="url(#vc-center-glow)" />
+
+  <!-- Inner Subtle Ring inside safe zone -->
+  <circle cx="256" cy="256" r="184" stroke="url(#vc-brand)" stroke-opacity="0.35" stroke-width="4" />
+
+  <!-- Voomcut Emblem scaled to fit comfortably inside central 72% safe zone -->
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <path
+      d="M158 134L382 256L158 378V134Z"
+      fill="url(#vc-brand)"
+      fill-opacity="0.24"
+      stroke="url(#vc-brand)"
+      stroke-width="22"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M148 176L348 330"
+      stroke="url(#vc-soft)"
+      stroke-width="26"
+      stroke-linecap="round"
+    />
+    <path
+      d="M148 336L348 182"
+      stroke="#FFFFFF"
+      stroke-width="24"
+      stroke-linecap="round"
+    />
+    <circle cx="136" cy="166" r="29" fill="#0B0B0F" stroke="url(#vc-brand)" stroke-width="17" />
+    <circle cx="136" cy="346" r="29" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="16" />
+    <circle cx="248" cy="256" r="12" fill="#0B0B0F" stroke="url(#vc-brand)" stroke-width="6" />
+  </g>
+</svg>

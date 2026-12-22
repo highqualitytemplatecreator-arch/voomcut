@@ -1,0 +1,6 @@
+{
+  "name": "Voomcut",
+  "description": "Cross-platform photo and video editing studio with multi-track timeline, real-time canvas effects, and precision export.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
